@@ -1,1 +1,2 @@
-Welcome to the fnb wiki!
+# Indice
+1. [[Querys|Querys]]
