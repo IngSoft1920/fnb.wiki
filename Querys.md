@@ -11,7 +11,7 @@
    -  Map [clave: nombre_item, elem: _ItemM_] con info de los items disponible de un restaurante, con el nombre del menu y el precio en dicho menu
    - _ItemM_{int item_id, String tipo,String nombre, _MenuM_ menu, _Item_menuM_ item_menu}
      - _MenuM_{String titulo}
-     - _Plato_menuM_{float precio}
+     - _Item_menuM_{float precio}
 4. `List<ComandaM> comandasTareaCocina(int tareaCocina)`
    - Lista con los platos de las comandas asignados a las comandas de una tarea simbólica cocina y la hora de la correspondiente comanda
    - _Comanda_{int comanda_id, LocalDateTime hora, _PlatoM_ plato}
