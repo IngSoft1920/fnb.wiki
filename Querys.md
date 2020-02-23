@@ -26,8 +26,8 @@
    - Inserta una comanda nueva dado una mesa, los platos y los items pedidos devolviendo el id de la comanda creada.
    - Donde:
      - _ComandaM_={int comanda_id}
-7. `void alojarMesa(int mesa_id)`
-   - Dado el id de una mesa, se reserva dicha mesa para la hora en la que se llama a la función.
+7. `void alojarMesa(int mesa_id, LocalDateTime fecha_hora)`
+   - Dado el id de una mesa, se reserva dicha mesa para la fecha y hora indicada (si fecha_hora=NULL -> fecha_hora es en la que se llama a la función).
 8. `void desalojarMesa(int mesa_id)`
    - Dado el id de una mesa, se quita la reserva de dicha mesa para la hora que se encuentra como mucho a 30 min antes de la llamada a la función.
 9. `List<Mesa_ubicacionM> horasNoDispRest(String nombre_rest, int capacidad)`
