@@ -80,6 +80,9 @@
 	     'platos':String[],
 	     'items':String[]
           }
+  - Salida:
+           
+         { }
    - Donde:
      - fecha_hora sigue el formato LocalDateTime [ yyyy-mm-ddThh:mm:ss ] 
      - tipoUbicacion: 
