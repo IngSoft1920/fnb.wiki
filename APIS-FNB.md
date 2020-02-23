@@ -67,3 +67,27 @@
 	     'fecha_reserva': String[];
           }
    - 	Donde fecha_reserva sigue el formato LocalDateTime [ yyyy-mm-ddThh:mm:ss ]
+- `/nuevoServicio POST` 
+  - Entrada:
+           
+         {
+
+	     'servicio_id': int,
+	     'fecha_hora': String,
+	     'id_cliente': String[],
+	     'tipoUbicacion': int,
+	     'ubicacion': String,
+	     'platos':String[],
+	     'items':String[]
+          }
+   - Donde:
+     - fecha_hora sigue el formato LocalDateTime [ yyyy-mm-ddThh:mm:ss ] 
+     - tipoUbicacion: 
+       - 1 para hacer una reserva en un restaurante
+       - 2 para hacer un pedido a una habitación
+     - ubicacion:
+       - si tipoUbicacion=1 -> nombre del restaurante
+       - si tipoUbicacion=2 -> numero de habitación
+     - platos e items: 
+       - si tipoUbicacion=1 -> lista vacía en ambos
+       - si tipoUbicacion=2 -> lista con los nombres de los platos e items solicitados (si no se ha solicitado de un tipo puede ir vacía su lista)
