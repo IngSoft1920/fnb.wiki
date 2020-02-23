@@ -1,4 +1,4 @@
-- `/platosRest GET`:
+- `/platosRest GET`
   - Entrada:
            
          {
@@ -18,7 +18,7 @@
           }
 
 
-- `/itemsRest GET`:
+- `/itemsRest GET`
   - Entrada: 
            
          {
@@ -37,7 +37,7 @@
 	     'precio_item': float[]
           }
 
-- `/infoRest GET`:
+- `/infoRest GET`
   - Entrada:
            
          { }
@@ -51,7 +51,7 @@
 	     'hora_clausura': String[];
           }
    - Donde hora_apertura y hora_clasura siguen el formato LocalTime [ hh:mm ]
-- `checkReservRest GET`:
+- `checkReservRest GET`
   - Entrada: 
            
          {
