@@ -1,5 +1,10 @@
 - `/platosRest GET`:
-  - Entrada:{ 'rest_nom':String }
+  - Entrada:
+           
+         {
+
+	     'rest_nom':String
+         }
   - Salida: 
            
          {
@@ -10,11 +15,16 @@
 	     'tipo_plato': String[],
 	     'nombre_plato': String[],
 	     'precio_plato': float[]
-           }
+          }
 
 
 - `/itemsRest GET`:
-  - Entrada:{ 'rest_nom':String }
+  - Entrada: 
+           
+         {
+
+	     'rest_nom':String
+          }
   - Salida: 
            
          {
@@ -25,10 +35,12 @@
 	     'tipo_item': String[],
 	     'nombre_item': String[],
 	     'precio_item': float[]
-           }
+          }
 
 - `/infoRest GET`:
-  - Entrada:{}
+  - Entrada:
+           
+         { }
   - Salida: 
            
          {
