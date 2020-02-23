@@ -1,4 +1,4 @@
-- `/platosRest/GET`:
+- `/platosRest GET`:
   - Entrada:{ 'rest_nom':String }
   - Salida: 
            
@@ -13,7 +13,7 @@
            }
 
 
-- `/itemsRest/GET`:
+- `/itemsRest GET`:
   - Entrada:{ 'rest_nom':String }
   - Salida: 
            
@@ -27,28 +27,31 @@
 	     'precio_item': float[]
            }
 
+- `/infoRest GET`:
+  - Entrada:{}
+  - Salida: 
+           
+         {
 
-SELECT  m.titulo AS nombre_menu, i.item_id AS item_id,"
-							+ " i.tipo AS tipo_item, i.nombre AS nombre_item, im.precio as precio_item"
+	     'restaurante_id': int[],
+	     'nombre': String[],
+	     'hora_apertura': String[];
+	     'hora_clausura': String[];
+          }
+   - Donde hora_apertura y hora_clasura siguen el formato LocalTime [ hh:mm ]
+- `checkReservRest GET`:
+  - Entrada: 
+           
+         {
 
-- `/infoRest/GET`:
-  -Entrada:{}
-  -Salida: {
-  'restaurante_id': int[],
-		'nombre': String[],
-		'hora_apertura': String[];
-		'hora_clausura': String[];
+	     'rest_nom': String,
+	     'capacidad': int
+          }
 
-   }
+  - Salida: 
+           
+         {
 
--- `checkReservRest/GET`:
-  -Entrada:
-	{
-		'rest_nom': String,
-		'capacidad': int
-	}
-  -Salida: 
-Salida: 
-	{ 
-		'fecha_reserva': String[];
-	} 
+	     'fecha_reserva': String[];
+          }
+   - 	Donde fecha_reserva sigue el formato LocalDateTime [ yyyy-mm-ddThh:mm:ss ]
