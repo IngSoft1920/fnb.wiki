@@ -30,3 +30,25 @@
 
 SELECT  m.titulo AS nombre_menu, i.item_id AS item_id,"
 							+ " i.tipo AS tipo_item, i.nombre AS nombre_item, im.precio as precio_item"
+
+- `/infoRest/GET`:
+  -Entrada:{}
+  -Salida: {
+  'restaurante_id': int[],
+		'nombre': String[],
+		'hora_apertura': String[];
+		'hora_clausura': String[];
+
+   }
+
+-- `checkReservRest/GET`:
+  -Entrada:
+	{
+		'rest_nom': String,
+		'capacidad': int
+	}
+  -Salida: 
+Salida: 
+	{ 
+		'fecha_reserva': String[];
+	} 
