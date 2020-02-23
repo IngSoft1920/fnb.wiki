@@ -30,6 +30,6 @@
    - Dado el id de una mesa, se reserva dicha mesa para la hora en la que se llama a la función.
 8. `void desalojarMesa(int mesa_id)`
    - Dado el id de una mesa, se quita la reserva de dicha mesa para la hora que se encuentra como mucho a 30 min antes de la llamada a la función.
-9. `List<MesaM> horasNoDispRest(String nom_rest, int capacidad)`
+9. `List<MesaM> horasNoDispRest(String nombre_rest, int capacidad)`
    - Lista de las horas no disponibles en un restaurante para un numero determinado de personas
      - _MesaM_={LocalDateTime fecha_reserva}
