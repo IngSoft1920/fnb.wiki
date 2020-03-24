@@ -70,10 +70,12 @@
     ``` Java      
     {
      'servicio_id': int,
+     'reserva_id': int,
      'fecha_hora': String,
-     'id_cliente': String[],
+     'num_clientes': int,
      'tipoUbicacion': int,
      'ubicacion': String,
+     'habitaciones_id': int[]
      'platos':String[],
      'items':String[]
     }
