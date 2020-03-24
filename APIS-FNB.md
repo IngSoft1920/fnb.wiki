@@ -89,6 +89,9 @@
      - tipoUbicacion: 
        - 1 para hacer una reserva en un restaurante
        - 2 para hacer un pedido a una habitación
+     - num_clientes:
+       - si tipoUbicacion=1 -> numero de clientes 
+       - si tipoUbicacion=2 -> 0
      - ubicacion:
        - si tipoUbicacion=1 -> nombre del restaurante
        - si tipoUbicacion=2 -> numero de habitación
