@@ -95,6 +95,9 @@
      - ubicacion:
        - si tipoUbicacion=1 -> nombre del restaurante
        - si tipoUbicacion=2 -> numero de habitación
+     - habitaciones_id:
+       - si tipoUbicacion=1 -> id's/num de las habitaciones de los clientes
+       - si tipoUbicacion=2 -> []
      - platos e items: 
        - si tipoUbicacion=1 -> lista vacía en ambos
        - si tipoUbicacion=2 -> lista con los nombres de los platos e items solicitados (si no se ha solicitado de un tipo puede ir vacía su lista)
